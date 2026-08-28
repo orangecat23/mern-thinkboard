@@ -1,0 +1,21 @@
+{
+  "name": "mern-thinkboard",
+  "version": "1.0.0",
+  "description": "A full-stack notes application built with the MERN stack. ThinkBoard allows users to create, view, update, and delete notes through a React-based frontend and a Node.js/Express backend connected to MongoDB.",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm instal --prefix backend && npm install --prefix frontend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/orangecat23/mern-thinkboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/orangecat23/mern-thinkboard/issues"
+  },
+  "homepage": "https://github.com/orangecat23/mern-thinkboard#readme"
+}
