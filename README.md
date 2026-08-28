@@ -45,3 +45,6 @@ The project also includes API rate limiting using Upstash Redis to prevent exces
 ### Tutorial
 
 https://youtu.be/F9gB5b4jgOI
+
+### deployed on render.com
+https://mern-thinkboard-31k4.onrender.com
