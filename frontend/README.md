@@ -1,16 +1,46 @@
-# React + Vite
+# ThinkBoard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack notes application built with the MERN stack. ThinkBoard allows users to create, view, update, and delete notes through a React-based frontend and a Node.js/Express backend connected to MongoDB.
 
-Currently, two official plugins are available:
+The project also includes API rate limiting using Upstash Redis to prevent excessive requests to the backend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Create notes
+- View all notes
+- View individual notes
+- Update notes
+- Delete notes
+- Form validation
+- Loading states
+- Toast notifications
+- API rate limiting
+- Responsive UI
+- MongoDB database integration
+- REST API architecture
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- React Router
+- Axios
+- React Hot Toast
+- Lucide React
+- Tailwind CSS
+- DaisyUI
+
+### Backend
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- REST API
+- dotenv
+- Upstash Redis
+- Upstash Ratelimit
+### Tutorial 
+https://youtu.be/F9gB5b4jgOI
+
